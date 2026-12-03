@@ -10,6 +10,7 @@ import '@/styles/storefront.css';
 const navigation = [
   { title: 'Celulares', href: '/store/used-phones' }, { title: 'Repuestos', href: '/store/spare-parts' },
   { title: 'Reparaciones', href: '/store/contact' }, { title: 'Para repuestos', href: '/store/for-parts' },
+  { title: 'Herramientas', href: '/tools' },
 ];
 export function StorefrontShell({ provider }: { provider: StorefrontProvider }) {
   const shell = provider.getShellView();

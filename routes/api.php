@@ -193,6 +193,20 @@ Route::prefix('v1')->group(function (): void {
  Route::get('/store/products',[InventoryController::class, 'showroomList'])->name('api.v1.store.products.index');
  Route::post('/store/payment/mercadopago/webhook', StorefrontMercadoPagoWebhookController::class)
   ->middleware('throttle:120,1')->name('api.v1.storefront.mercadopago.webhook');
+ // Public technical tools & resources catalog (no authentication required).
+ Route::get('/tools', [\App\Presentation\Http\Controllers\ToolsController::class, 'catalog'])->name('api.v1.tools.catalog');
+
+ // Tools catalog administration (requires tools.manage).
+ Route::middleware(['auth:sanctum', 'permission:tools.manage'])->group(function (): void {
+  Route::get('/admin/tools', [\App\Presentation\Http\Controllers\ToolsController::class, 'adminIndex'])->name('api.v1.admin.tools.index');
+  Route::post('/admin/tools/categories', [\App\Presentation\Http\Controllers\ToolsController::class, 'storeCategory'])->name('api.v1.admin.tools.categories.store');
+  Route::patch('/admin/tools/categories/{id}', [\App\Presentation\Http\Controllers\ToolsController::class, 'updateCategory'])->name('api.v1.admin.tools.categories.update');
+  Route::delete('/admin/tools/categories/{id}', [\App\Presentation\Http\Controllers\ToolsController::class, 'destroyCategory'])->name('api.v1.admin.tools.categories.destroy');
+  Route::post('/admin/tools/resources', [\App\Presentation\Http\Controllers\ToolsController::class, 'storeResource'])->name('api.v1.admin.tools.resources.store');
+  Route::patch('/admin/tools/resources/{id}', [\App\Presentation\Http\Controllers\ToolsController::class, 'updateResource'])->name('api.v1.admin.tools.resources.update');
+  Route::delete('/admin/tools/resources/{id}', [\App\Presentation\Http\Controllers\ToolsController::class, 'destroyResource'])->name('api.v1.admin.tools.resources.destroy');
+ });
+
  Route::get('/admin/master-data',[MasterDataController::class, 'catalog'])->name('api.v1.admin.master-data.catalog');
  Route::get('/admin/master-data/{kind}',[MasterDataController::class, 'index'])->name('api.v1.admin.master-data.index');
  Route::post('/admin/master-data/{kind}',[MasterDataController::class, 'store'])->middleware(['auth:sanctum', 'permission:catalog.manage'])->name('api.v1.admin.master-data.store');

@@ -20,8 +20,20 @@ class DemoSeederValidationTest extends TestCase
 {
     use RefreshDatabase;
 
+    protected function tearDown(): void
+    {
+        \Carbon\Carbon::setTestNow();
+        parent::tearDown();
+    }
+
     public function test_demo_seeder_populates_data_and_financial_reports_are_correct(): void
     {
+        // Freeze time mid-month so the demo sale (sold_at = now()-5 days) and the
+        // settlements report (defaults to the current month) always resolve to the
+        // same month, regardless of the real calendar date on which the suite runs.
+        // Without this, the test fails on the first days of any month.
+        \Carbon\Carbon::setTestNow(\Carbon\Carbon::create(2026, 6, 15, 12, 0, 0));
+
         // Insert a non-demo record to verify it is NOT deleted
         $nonDemoConsignor = Consignor::create([
             'id' => (string) Str::ulid(),

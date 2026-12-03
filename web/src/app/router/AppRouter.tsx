@@ -53,6 +53,9 @@ import { InventoryView } from '@/inventory/InventoryView';
 import { OrderListView } from '@/orders/OrderListView';
 import { AuthenticatedAdminShell } from '@/auth/AuthenticatedAdminShell';
 import { StorefrontShell } from '@/shell/StorefrontShell';
+import { ApiToolsGateway } from '@/features/tools/infrastructure/ApiToolsGateway';
+import { ToolsPage } from '@/features/tools/presentation/ToolsPage';
+import { ToolsAdminPage } from '@/features/tools/presentation/ToolsAdminPage';
 
 const passwordResetContentProvider = new JsonPasswordResetContentProvider();
 const passwordResetGateway = new MockPasswordResetGateway();
@@ -67,6 +70,7 @@ const defaultMasterDataProvider = new JsonMasterDataProvider();
 const masterDataGateway = new ApiMasterDataGateway();
 const masterDataAdminViewProvider = new JsonMasterDataAdminViewProvider();
 const defaultStorefrontProvider = new JsonStorefrontProvider();
+const toolsGateway = new ApiToolsGateway();
 
 export function AppRouter() {
   const [storefrontProvider, setStorefrontProvider] = useState<StorefrontProvider>(defaultStorefrontProvider);
@@ -153,6 +157,7 @@ export function AppRouter() {
         <Route path="store/account" element={<Navigate to="/store/account/sign-in" replace />} />
         <Route path="store/account/sign-in" element={<StorefrontCustomerIdentityPage mode="sign-in" provider={storefrontProvider} />} />
         <Route path="store/account/register" element={<StorefrontCustomerIdentityPage mode="register" provider={storefrontProvider} />} />
+        <Route path="tools" element={<ToolsPage gateway={toolsGateway} />} />
       </Route>
 
       <Route element={<AuthenticatedAdminShell />}>
@@ -178,6 +183,7 @@ export function AppRouter() {
         <Route path="admin/ai-prompts" element={<AiPromptCatalogPage />} />
         <Route path="admin/reference-prices" element={<ReferencePriceImportPage />} />
         <Route path="admin/reference-prices/compare" element={<ReferencePriceComparisonPage />} />
+        <Route path="admin/tools" element={<ToolsAdminPage gateway={toolsGateway} />} />
         <Route path="admin/settings/store-campaigns" element={<StorefrontCampaignSettingsPage />} />
         <Route path="admin/settings/media-storage" element={<MediaStorageSettingsPage />} />
         <Route path="admin/finance/settlements" element={<FinancialSettlementsPage />} />
