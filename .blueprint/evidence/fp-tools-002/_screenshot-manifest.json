@@ -1,0 +1,30 @@
+[
+  {
+    "view": "tools-public-mobile",
+    "status": 200,
+    "title": "FixPhone"
+  },
+  {
+    "view": "tools-search-mobile",
+    "status": "filtered:driver"
+  },
+  {
+    "view": "tools-admin-mobile",
+    "status": 200,
+    "title": "FixPhone"
+  },
+  {
+    "view": "tools-public-desktop",
+    "status": 200,
+    "title": "FixPhone"
+  },
+  {
+    "view": "tools-search-desktop",
+    "status": "filtered:driver"
+  },
+  {
+    "view": "tools-admin-desktop",
+    "status": 200,
+    "title": "FixPhone"
+  }
+]

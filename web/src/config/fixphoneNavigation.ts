@@ -67,6 +67,7 @@ export const fixPhoneNavigation: readonly FixPhoneNavGroup[] = [
     label: 'Administración',
     items: [
       { label: 'Liquidaciones 50%', to: '/admin/finance/settlements', icon: 'chart' },
+      { label: 'Herramientas técnicas', to: '/admin/tools', icon: 'wrench' },
       { label: 'Prompts de IA', to: '/admin/ai-prompts', icon: 'book' },
       { label: 'Precios de referencia', to: '/admin/reference-prices', icon: 'chart' },
       { label: 'Comparador de tarifas', to: '/admin/reference-prices/compare', icon: 'chart' },
