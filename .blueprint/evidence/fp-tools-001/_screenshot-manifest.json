@@ -1,0 +1,44 @@
+[
+  {
+    "viewport": "mobile",
+    "path": "/store",
+    "status": 200,
+    "title": "FixPhone",
+    "file": "/workspaces/FixPhone/.blueprint/evidence/fp-tools-001/01-storefront-home-mobile.png"
+  },
+  {
+    "viewport": "mobile",
+    "path": "/store/products",
+    "status": 200,
+    "title": "FixPhone",
+    "file": "/workspaces/FixPhone/.blueprint/evidence/fp-tools-001/02-storefront-products-mobile.png"
+  },
+  {
+    "viewport": "mobile",
+    "path": "/authentication/sign-in",
+    "status": 200,
+    "title": "FixPhone",
+    "file": "/workspaces/FixPhone/.blueprint/evidence/fp-tools-001/03-admin-sign-in-mobile.png"
+  },
+  {
+    "viewport": "desktop",
+    "path": "/store",
+    "status": 200,
+    "title": "FixPhone",
+    "file": "/workspaces/FixPhone/.blueprint/evidence/fp-tools-001/01-storefront-home-desktop.png"
+  },
+  {
+    "viewport": "desktop",
+    "path": "/store/products",
+    "status": 200,
+    "title": "FixPhone",
+    "file": "/workspaces/FixPhone/.blueprint/evidence/fp-tools-001/02-storefront-products-desktop.png"
+  },
+  {
+    "viewport": "desktop",
+    "path": "/authentication/sign-in",
+    "status": 200,
+    "title": "FixPhone",
+    "file": "/workspaces/FixPhone/.blueprint/evidence/fp-tools-001/03-admin-sign-in-desktop.png"
+  }
+]
