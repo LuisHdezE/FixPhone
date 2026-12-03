@@ -1,0 +1,62 @@
+[
+  {
+    "label": "external-private-port",
+    "requested": "https://curly-memory-745v95xv6xqhx75w-8099.app.github.dev/tools",
+    "finalUrl": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fcodespaces%2Fauth%2Fcurly-memory-745v95xv6xqhx75w%3Fid%3Dneat-plane-8x1hzvf%26cluster%3Duse2%26name%3Dcurly-memory-745v95xv6xqhx75w%26port%3D8099%26pb%3Dhttps%253A%252F%252Fcurly-memory-745v95xv6xqhx75w-8099.app.github.dev%252Fauth%252Fpostback%252Ftunnel%253Frd%253D%25252Ftools%2526tunnel%253D1%26cid%3D5830a83a-bdc3-4ee3-802c-244d9a922fe7%26type%3Dbasis",
+    "docStatus": 200,
+    "bodyPreview": "Skip to content\nSign in to GitHub\nUsername or email address\nPassword\nForgot password?\nor\nContinue with Google\nContinue with Apple\n\nNew to GitHub? Create an account\n\nSign in with a passkey\n\nTerms\nPriva",
+    "network": [
+      {
+        "status": 302,
+        "url": "https://curly-memory-745v95xv6xqhx75w-8099.app.github.dev/tools"
+      },
+      {
+        "status": 302,
+        "url": "https://github.dev/pf-signin?id=neat-plane-8x1hzvf&cluster=use2&name=curly-memory-745v95xv6xqhx75w&port=8099&pb=https%3A"
+      },
+      {
+        "status": 200,
+        "url": "https://curly-memory-745v95xv6xqhx75w.github.dev/pf-signin?id=neat-plane-8x1hzvf&cluster=use2&name=curly-memory-745v95xv"
+      }
+    ],
+    "console": [
+      "info: vscs:web-client:07be:port-forwarding-telemetry:telemetry-service initialize {\n  \"browserId\": \"79eb7dadc6903f80208502469327bebc\",\n  \"sessionId\": \"1edef58b-",
+      "error: Permissions policy violation: unload is not allowed in this document.",
+      "error: Permissions policy violation: unload is not allowed in this document.",
+      "debug: vscs:web-client:07be:port-forwarding-telemetry:telemetry-service track codespaces/web/pf/action_start",
+      "error: Failed to load resource: the server responded with a status of 401 ()",
+      "debug: vscs:web-client:07be:port-forwarding-telemetry:telemetry-service track codespaces/web/pf/action_stop",
+      "REQFAIL https://curly-memory-745v95xv6xqhx75w.github.dev/diagnostic?cors=true&content-type=application/x-jso net::ERR_ABORTED"
+    ]
+  },
+  {
+    "label": "localhost",
+    "requested": "http://127.0.0.1:8099/tools",
+    "finalUrl": "http://127.0.0.1:8099/tools",
+    "docStatus": 200,
+    "bodyPreview": "Ir al contenido\nFixPhone\nCELULARES · REPUESTOS · REPARACIONES\nCelulares\nRepuestos\nReparaciones\nPara repuestos\nHerramientas\nBuscar\n\nSOPORTE TÉCNICO\n\nHerramientas y recursos técnicos\n\nAplicaciones ofici",
+    "network": [
+      {
+        "status": 200,
+        "url": "http://127.0.0.1:8099/tools"
+      },
+      {
+        "status": 500,
+        "url": "http://127.0.0.1:8099/api/v1/tools"
+      },
+      {
+        "status": 500,
+        "url": "http://127.0.0.1:8099/api/v1/admin/master-data"
+      },
+      {
+        "status": 500,
+        "url": "http://127.0.0.1:8099/api/v1/store/products"
+      }
+    ],
+    "console": [
+      "error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+    ]
+  }
+]

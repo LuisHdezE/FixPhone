@@ -30,3 +30,5 @@ capturas/
 /public/assets/
 /public/index.html
 /deploy-output/
+# Local development database (never committed)
+/storage/dev/
